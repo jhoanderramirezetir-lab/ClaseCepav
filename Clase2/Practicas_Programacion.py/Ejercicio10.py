@@ -1,0 +1,5 @@
+horas = int(input("Ingrese el numero en horas"))
+minutos = int(input("Ingrese el numero en minutos"))
+segundos = int(input("Ingrese el numero en segundos"))
+total_segundos = (horas * 3600 + minutos* 60 + segundos)
+print(total_segundos)
